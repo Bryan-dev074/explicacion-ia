@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Guia interativo sobre MCP, Skills e automacao com IA: conceitos, casos de uso, custos e seguranca."
+    />
+    <title>IA conectada: MCP + Skills</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas id="network-bg" aria-hidden="true"></canvas>
+    <div class="page-shell">
+      <header class="topbar" aria-label="Navegacao principal">
+        <a class="brand" href="#inicio" aria-label="Voltar ao inicio">
+          <span class="brand-mark">AI</span>
+          <span data-i18n="brand">IA conectada</span>
+        </a>
+        <nav class="desktop-nav">
+          <a href="#formula" data-i18n="navFormula">Formula</a>
+          <a href="#casos" data-i18n="navCases">Casos</a>
+          <a href="#comparativo" data-i18n="navCompare">Comparativo</a>
+          <a href="#custos" data-i18n="navCosts">Custos</a>
+          <a href="#seguranca" data-i18n="navSecurity">Seguranca</a>
+        </nav>
+        <div class="language-switch" role="group" aria-label="Idioma">
+          <button class="lang-btn active" type="button" data-lang="pt" aria-pressed="true">
+            <span class="flag">🇧🇷</span>
+            <span>PT</span>
+          </button>
+          <button class="lang-btn" type="button" data-lang="es" aria-pressed="false">
+            <span class="flag">🇵🇾</span>
+            <span>ES</span>
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero" id="inicio">
+          <div class="hero-copy reveal">
+            <p class="eyebrow" data-i18n="heroEyebrow">Guia visual e pratico</p>
+            <h1 data-i18n="heroTitle">A IA deixou de ser um chat: agora pode operar ferramentas, dados e fluxos completos.</h1>
+            <p class="hero-lead" data-i18n="heroLead">
+              Entenda como MCP conecta a IA ao mundo real, como Skills ensinam processos, e como combinar tudo para automatizar software, negocios e navegacao web com criterio.
+            </p>
+            <div class="hero-actions">
+              <a class="primary-action magnetic" href="#formula">
+                <span data-i18n="startButton">Comecar pelo essencial</span>
+                <span aria-hidden="true">↘</span>
+              </a>
+              <a class="secondary-action magnetic" href="#custos" data-i18n="costButton">Ver calculadora</a>
+            </div>
+          </div>
+          <aside class="hero-panel reveal" aria-label="Resumo rapido">
+            <div class="orbit" aria-hidden="true">
+              <span class="node node-a">MCP</span>
+              <span class="node node-b">Skills</span>
+              <span class="node node-c">Agentes</span>
+              <span class="core">IA</span>
+            </div>
+            <div class="metric-row">
+              <div>
+                <strong data-i18n="metricOne">1 protocolo</strong>
+                <span data-i18n="metricOneText">para conectar ferramentas</span>
+              </div>
+              <div>
+                <strong data-i18n="metricTwo">Skills sob demanda</strong>
+                <span data-i18n="metricTwoText">para aplicar metodos</span>
+              </div>
+            </div>
+          </aside>
+        </section>
+
+        <section class="section" id="formula">
+          <div class="section-heading reveal">
+            <p class="eyebrow" data-i18n="formulaEyebrow">A formula</p>
+            <h2 data-i18n="formulaTitle">Conector + cerebro operacional</h2>
+            <p data-i18n="formulaIntro">
+              Para automatizar bem, a IA precisa de duas coisas: acesso seguro ao que existe e instrucoes claras sobre como agir.
+            </p>
+          </div>
+          <div class="formula-grid">
+            <article class="feature-card reveal">
+              <span class="icon-badge">01</span>
+              <h3 data-i18n="mcpTitle">MCP: o conector universal</h3>
+              <p data-i18n="mcpText">
+                O Model Context Protocol padroniza a conexao entre assistentes de IA e fontes externas como arquivos, bancos de dados, GitHub, Slack, Figma, Notion ou navegadores.
+              </p>
+              <ul>
+                <li data-i18n="mcpBullet1">Evita criar uma integracao diferente para cada ferramenta.</li>
+                <li data-i18n="mcpBullet2">Permite servidores locais ou remotos com ferramentas, recursos e dados.</li>
+                <li data-i18n="mcpBullet3">Ajuda a IA a responder com contexto real, nao apenas memoria do chat.</li>
+              </ul>
+            </article>
+            <article class="feature-card reveal">
+              <span class="icon-badge">02</span>
+              <h3 data-i18n="skillsTitle">Skills: o manual de operacoes</h3>
+              <p data-i18n="skillsText">
+                Skills sao pacotes reutilizaveis com instrucoes, contexto e recursos opcionais. Elas ensinam a IA a seguir uma metodologia especifica.
+              </p>
+              <ul>
+                <li data-i18n="skillsBullet1">Carregam sob demanda quando a tarefa e relevante.</li>
+                <li data-i18n="skillsBullet2">Podem incluir checklists, scripts, modelos e boas praticas.</li>
+                <li data-i18n="skillsBullet3">Transformam um agente geral em especialista de um fluxo.</li>
+              </ul>
+            </article>
+            <article class="feature-card accent-card reveal">
+              <span class="icon-badge">03</span>
+              <h3 data-i18n="powerTitle">O superpoder esta na combinacao</h3>
+              <p data-i18n="powerText">
+                MCP entrega ferramentas e dados. Skills entregam criterio, ordem e padrao. Juntos, criam agentes capazes de executar trabalhos reais com menos improviso.
+              </p>
+              <div class="mini-flow" aria-label="Fluxo MCP Skills">
+                <span data-i18n="flowData">Dados</span>
+                <b>→</b>
+                <span>MCP</span>
+                <b>→</b>
+                <span>Skill</span>
+                <b>→</b>
+                <span data-i18n="flowAction">Acao</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section tinted" id="casos">
+          <div class="section-heading reveal">
+            <p class="eyebrow" data-i18n="casesEyebrow">O que automatizar</p>
+            <h2 data-i18n="casesTitle">Casos de uso explicados por etapas</h2>
+          </div>
+          <div class="step-tabs reveal" role="tablist" aria-label="Casos de uso">
+            <button class="tab active" type="button" data-tab="dev" role="tab" aria-selected="true" data-i18n="tabDev">Software</button>
+            <button class="tab" type="button" data-tab="business" role="tab" aria-selected="false" data-i18n="tabBusiness">Negocios</button>
+            <button class="tab" type="button" data-tab="browser" role="tab" aria-selected="false" data-i18n="tabBrowser">Web visual</button>
+          </div>
+          <div class="tab-panels reveal">
+            <article class="tab-panel active" data-panel="dev">
+              <h3 data-i18n="devTitle">Desenvolvimento e DevOps assistido</h3>
+              <ol>
+                <li data-i18n="devStep1">A IA le o repositorio, entende convencoes e detecta erros ou oportunidades.</li>
+                <li data-i18n="devStep2">MCP conecta terminal, arquivos, GitHub, testes e ferramentas de qualidade.</li>
+                <li data-i18n="devStep3">Skills aplicam regras do projeto: estilo, arquitetura, revisao e checklist de entrega.</li>
+                <li data-i18n="devStep4">O resultado pode ser uma correcao, refatoracao, relatorio ou prototipo verificavel.</li>
+              </ol>
+            </article>
+            <article class="tab-panel" data-panel="business">
+              <h3 data-i18n="businessTitle">Processos de negocio e operacoes</h3>
+              <ol>
+                <li data-i18n="businessStep1">A IA recebe um objetivo: resumir reunioes, revisar contratos ou consolidar indicadores.</li>
+                <li data-i18n="businessStep2">MCP acessa documentos, calendario, Slack, Jira, Google Workspace ou banco de dados.</li>
+                <li data-i18n="businessStep3">A Skill define formato, aprovadores, regras de risco e destino de cada entrega.</li>
+                <li data-i18n="businessStep4">O fluxo termina com tarefas criadas, mensagens preparadas e evidencias organizadas.</li>
+              </ol>
+            </article>
+            <article class="tab-panel" data-panel="browser">
+              <h3 data-i18n="browserTitle">Navegacao e operacao web autonoma</h3>
+              <ol>
+                <li data-i18n="browserStep1">Quando nao existe API, um agente visual pode abrir o navegador e observar a tela.</li>
+                <li data-i18n="browserStep2">Ele identifica botoes, campos e estados, depois executa cliques e preenchimentos.</li>
+                <li data-i18n="browserStep3">A Skill reduz erro humano: diz onde clicar, o que validar e quando parar.</li>
+                <li data-i18n="browserStep4">Ideal para sistemas legados, auditorias visuais e testes de interface.</li>
+              </ol>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" id="comparativo">
+          <div class="section-heading reveal">
+            <p class="eyebrow" data-i18n="compareEyebrow">Escolha certa</p>
+            <h2 data-i18n="compareTitle">Qual ferramenta usar?</h2>
+            <p data-i18n="compareIntro">
+              Pense em tres modos de trabalho: programar com voce no teclado, executar em segundo plano, ou operar interfaces pela tela.
+            </p>
+          </div>
+          <div class="compare-grid reveal">
+            <article>
+              <h3 data-i18n="codeTitle">Claude Code</h3>
+              <p data-i18n="codeText">Melhor para engenharia de software local, depuracao, testes e edicao guiada por terminal.</p>
+              <span data-i18n="codeTag">Humano no loop</span>
+            </article>
+            <article>
+              <h3 data-i18n="hermesTitle">Agente em segundo plano</h3>
+              <p data-i18n="hermesText">Melhor para rotinas programadas: revisar repositorios, criar relatorios e enviar resumos enquanto voce esta ausente.</p>
+              <span data-i18n="hermesTag">Execucao desatendida</span>
+            </article>
+            <article>
+              <h3 data-i18n="visualTitle">Agente visual</h3>
+              <p data-i18n="visualText">Melhor para sites ou aplicativos sem API, onde a IA precisa ver a interface, clicar e validar estados.</p>
+              <span data-i18n="visualTag">Controle por tela</span>
+            </article>
+          </div>
+          <div class="decision-box reveal">
+            <div>
+              <h3 data-i18n="decisionTitle">Mini arvore de decisao</h3>
+              <p data-i18n="decisionQuestion">O que voce precisa fazer agora?</p>
+            </div>
+            <div class="decision-actions">
+              <button class="choice magnetic" type="button" data-choice="code" data-i18n="choiceCode">Editar codigo</button>
+              <button class="choice magnetic" type="button" data-choice="auto" data-i18n="choiceAuto">Automatizar rotina</button>
+              <button class="choice magnetic" type="button" data-choice="visual" data-i18n="choiceVisual">Clicar em uma web</button>
+            </div>
+            <p class="decision-result" id="decision-result" data-i18n="decisionDefault">Escolha uma opcao para ver a recomendacao.</p>
+          </div>
+        </section>
+
+        <section class="section tinted" id="custos">
+          <div class="section-heading reveal">
+            <p class="eyebrow" data-i18n="costEyebrow">Planejamento</p>
+            <h2 data-i18n="costTitle">Calculadora simples de custo de API</h2>
+            <p data-i18n="costIntro">
+              Estime o custo mensal usando precos de referencia do Claude Sonnet 4.6: US$ 3 por milhao de tokens de entrada e US$ 15 por milhao de saida. Cache hits custam 10% da entrada base.
+            </p>
+          </div>
+          <div class="calculator reveal">
+            <label>
+              <span data-i18n="inputTokens">Tokens de entrada por execucao</span>
+              <input id="input-tokens" type="range" min="1000" max="100000" value="25000" step="1000" />
+              <strong id="input-value">25.000</strong>
+            </label>
+            <label>
+              <span data-i18n="outputTokens">Tokens de saida por execucao</span>
+              <input id="output-tokens" type="range" min="500" max="10000" value="2500" step="500" />
+              <strong id="output-value">2.500</strong>
+            </label>
+            <label>
+              <span data-i18n="runsDay">Execucoes por dia</span>
+              <input id="runs-day" type="range" min="1" max="200" value="60" step="1" />
+              <strong id="runs-value">60</strong>
+            </label>
+            <label>
+              <span data-i18n="cacheRate">Percentual de entrada lida do cache</span>
+              <input id="cache-rate" type="range" min="0" max="90" value="50" step="5" />
+              <strong id="cache-value">50%</strong>
+            </label>
+            <div class="cost-output">
+              <span data-i18n="monthlyEstimate">Estimativa mensal</span>
+              <strong id="monthly-cost">US$ 0</strong>
+              <small data-i18n="costNote">Estimativa educativa. Consulte a tabela oficial antes de orcar producao.</small>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="seguranca">
+          <div class="section-heading reveal">
+            <p class="eyebrow" data-i18n="securityEyebrow">Boas praticas</p>
+            <h2 data-i18n="securityTitle">Automacao poderosa exige controle</h2>
+          </div>
+          <div class="security-list reveal">
+            <article>
+              <span>✓</span>
+              <div>
+                <h3 data-i18n="safeTitle1">Permissoes minimas</h3>
+                <p data-i18n="safeText1">Conecte apenas as pastas, APIs e acoes necessarias para cada fluxo.</p>
+              </div>
+            </article>
+            <article>
+              <span>✓</span>
+              <div>
+                <h3 data-i18n="safeTitle2">Aprovacao humana</h3>
+                <p data-i18n="safeText2">Mantenha confirmacao antes de enviar emails, publicar mensagens, apagar dados ou fazer compras.</p>
+              </div>
+            </article>
+            <article>
+              <span>✓</span>
+              <div>
+                <h3 data-i18n="safeTitle3">Logs e rastreabilidade</h3>
+                <p data-i18n="safeText3">Registre entradas, decisoes, ferramentas usadas e resultados para auditoria.</p>
+              </div>
+            </article>
+            <article>
+              <span>✓</span>
+              <div>
+                <h3 data-i18n="safeTitle4">Cache e contexto bem desenhados</h3>
+                <p data-i18n="safeText4">Coloque instrucoes e contexto estavel no inicio para reduzir custo e melhorar consistencia.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section sources reveal">
+          <h2 data-i18n="sourcesTitle">Fontes usadas para atualizar o conteudo</h2>
+          <p data-i18n="sourcesIntro">Links oficiais e tecnicos para continuar estudando:</p>
+          <div class="source-links">
+            <a href="https://www.anthropic.com/news/model-context-protocol" target="_blank" rel="noreferrer">Anthropic: Model Context Protocol</a>
+            <a href="https://modelcontextprotocol.io/docs/getting-started/intro" target="_blank" rel="noreferrer">MCP Docs: introducao</a>
+            <a href="https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview" target="_blank" rel="noreferrer">Claude Docs: Agent Skills</a>
+            <a href="https://platform.claude.com/docs/en/build-with-claude/prompt-caching" target="_blank" rel="noreferrer">Claude Docs: Prompt caching</a>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
